@@ -64,7 +64,7 @@
   "devDependencies": {
     "@eslint/js": "^8.49.0",
     "@rollup/plugin-terser": "0.4.4",
-    "@tsconfig/node16": "^16.1.1",
+    "@tsconfig/node18": "^18.2.0",
     "@types/mocha": "^10.0.3",
     "@types/node": "20.12.6",
     "eslint": "^8.21.0",
