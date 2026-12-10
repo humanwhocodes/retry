@@ -63,7 +63,7 @@
   "license": "Apache-2.0",
   "devDependencies": {
     "@eslint/js": "^8.49.0",
-    "@rollup/plugin-terser": "0.4.4",
+    "@rollup/plugin-terser": "1.1.0",
     "@tsconfig/node16": "^16.1.1",
     "@types/mocha": "^10.0.3",
     "@types/node": "20.12.6",
