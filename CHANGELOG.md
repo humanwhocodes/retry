@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/humanwhocodes/retry/compare/retry-v0.4.3...retry-v0.4.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* stop retrying aborted tasks ([#58](https://github.com/humanwhocodes/retry/issues/58)) ([4da0ccd](https://github.com/humanwhocodes/retry/commit/4da0ccd1083ac991036de9280a2211c6af7de059))
+
 ## [0.4.3](https://github.com/humanwhocodes/retry/compare/retry-v0.4.2...retry-v0.4.3) (2025-05-06)
 
 
